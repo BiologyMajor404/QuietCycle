@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiet Cycle · Polityka prywatności</title>
+<style>
+  /* Layout: a single narrow column of text, like a printed document; no cards. */
+  :root {
+    --bg: #fbf7f9; --fg: #2a2027; --muted: #6c5d67; --accent: #7a4e6b; --rule: #e6dae1; --dot: #e0717f;
+    --display: "Lora", Georgia, "Times New Roman", serif;
+    --body: "PT Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #1b1519; --fg: #efe5ea; --muted: #b9a9b3; --accent: #d7a6c6; --rule: #3a2f36; --dot: #ec8794; color-scheme: dark; }
+  }
+  :root[data-theme="dark"] { --bg: #1b1519; --fg: #efe5ea; --muted: #b9a9b3; --accent: #d7a6c6; --rule: #3a2f36; --dot: #ec8794; color-scheme: dark; }
+  body { background: var(--bg); color: var(--fg); font: 17px/1.65 var(--body);
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 72px; }
+  main { max-width: 40rem; margin: 0 auto; }
+  .mark { display: flex; align-items: center; gap: 10px; color: var(--accent); font-weight: 700; letter-spacing: .04em; font-size: 13px; text-transform: uppercase; }
+  h1 { font: 600 2.1rem/1.2 var(--display); margin: 18px 0 2px; text-wrap: balance; }
+  h2 { font: 600 1.2rem/1.3 var(--display); color: var(--accent); margin: 30px 0 4px; text-wrap: balance; }
+  p { margin: 0 0 8px; white-space: pre-line; }
+  .meta { color: var(--muted); font-size: 15px; }
+  .meta a { color: var(--accent); }
+  .lead { font-size: 1.12rem; margin-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">
+    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M7.2 4.6 A7.6 7.6 0 1 0 14.8 4.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="11" cy="3.2" r="2.1" fill="var(--dot)"/></svg>
+    Quiet Cycle
+  </div>
+<section lang="pl">
+<h1>Polityka prywatności</h1>
+<p class="meta">Aplikacja „Quiet Cycle” (com.quietcycle.app). Wersja z 27 listopada 2026 r.</p>
+<p class="meta"><a href="./" hreflang="en" lang="en">English version</a></p>
+<p class="lead">W skrócie: Twoje wpisy pozostają na Twoim urządzeniu, zaszyfrowane. Aplikacja nie łączy się z internetem, nie korzysta z analityki i nigdzie nie wysyła Twoich wpisów.</p>
+<h2>Jakie dane są przetwarzane</h2>
+<p>Wyłącznie wpisy, które dodajesz samodzielnie: dni miesiączki, objawy, nastrój, temperatura, waga, sen, wyniki testów, data urodzenia dziecka, notatki i ustawienia. Są przechowywane na urządzeniu i wykorzystywane wyłącznie w Aplikacji: do jej obliczeń oraz do kopii zapasowych, arkuszy i podsumowań, które tworzysz samodzielnie. Twórca nie ma do nich dostępu.</p>
+<h2>Czego Aplikacja nie robi</h2>
+<p>• nie łączy się z internetem (na Androidzie Aplikacja nie ma uprawnienia do sieci);
+• nie korzysta z analityki, reklam, narzędzi śledzących, usług powiadomień push ani zewnętrznych SDK wysyłających dane;
+• nie wymaga rejestracji, adresu e-mail ani numeru telefonu;
+• nie jest objęta kopiami zapasowymi w chmurze Google ani iCloud;
+• nie sprzedaje danych i nikomu ich nie udostępnia.</p>
+<h2>Ochrona</h2>
+<p>Wpisy są szyfrowane algorytmem AES-256-GCM. Klucz jest przechowywany w bezpiecznym magazynie systemu (Android Keystore, iOS Keychain), a gdy ustawiony jest PIN — jest wyprowadzany z kodu PIN (PBKDF2). Jeśli zapomnisz kodu PIN, dane można przywrócić wyłącznie z Twojej własnej kopii zapasowej. Ustawienia wyglądu (motyw, kolor, ikona) są przechowywane oddzielnie od wpisów, aby ekran odblokowania wyglądał jak zwykle.
+
+Biometria (opcjonalnie). Jeśli włączysz odblokowanie odciskiem palca lub Face ID, odcisk palca i twarz sprawdza sam system — Aplikacja otrzymuje tylko odpowiedź „tak” lub „nie”. W tym celu klucz do danych jest dodatkowo przechowywany w bezpiecznym magazynie systemu.</p>
+<h2>Uprawnienia</h2>
+<p>• Powiadomienia i wibracje — do przypomnień, które włączysz samodzielnie. Są tworzone na urządzeniu, bez serwerów.
+• Uruchamianie po restarcie (Android) — aby przypomnienia działały po ponownym uruchomieniu telefonu.
+• Biometria — tylko jeśli włączysz odblokowanie odciskiem palca lub Face ID.
+• Zakupy (Google Play &#47; App Store) — tylko jeśli kupisz „Quiet Cycle Plus” lub wesprzesz twórcę. Płatność obsługuje aplikacja sklepu; Aplikacja otrzymuje od niej jedynie potwierdzenie zakupu, bez danych karty, a sklep nie otrzymuje z Aplikacji żadnych Twoich wpisów. Aplikacja kontaktuje się ze sklepem tylko wtedy, gdy otwarty jest ekran „Quiet Cycle Plus”, gdy kupujesz lub przywracasz zakupy, oraz przy następnym uruchomieniu, jeśli płatność nie została zakończona. Informacja o zakupie jest przechowywana na urządzeniu.</p>
+<h2>Widżet i ikona</h2>
+<p>Widżet (Android, „Quiet Cycle Plus”, opcjonalnie). Jeśli dodasz widżet do ekranu głównego, Aplikacja przechowuje dla niego na urządzeniu datę początku cyklu i przewidywaną datę miesiączki w postaci niezaszyfrowanej; widżet jest widoczny na ekranie nawet wtedy, gdy dzienniczek jest zablokowany. Po usunięciu widżetu te dane są kasowane. Ikona maskująca („Notes”, „Calculator”) i kolorowe ikony zmieniają jedynie wygląd Aplikacji w telefonie.</p>
+<h2>Import, eksport i usuwanie</h2>
+<p>Podczas importu Aplikacja odczytuje wyłącznie plik wybrany przez Ciebie i niczego nigdzie nie wysyła. Kopie zapasowe, arkusze CSV i podsumowania dla lekarza (tekst lub PDF) są tworzone tylko na Twoje żądanie i zapisywane w wybranym przez Ciebie miejscu. Kopie zapasowe są szyfrowane hasłem; arkusze i podsumowania — nie. Wszystkie dane możesz usunąć w ustawieniach („Delete all data”) lub usuwając Aplikację.</p>
+<h2>Jeśli piszesz do Twórcy</h2>
+<p>Jeśli napiszesz na adres rizzlershrekizzler@gmail.com, Twórca otrzyma Twój adres e-mail i wiadomość i wykorzysta je wyłącznie, aby odpowiedzieć i załatwić Twoją sprawę (art. 6 ust. 1 lit. b i f RODO). Zwykłe pytania są usuwane najpóźniej 6 miesięcy po udzieleniu odpowiedzi. Reklamacje i wnioski o zwrot są przechowywane przez 2 lata — tyle trwa odpowiedzialność za zgodność zakupionych funkcji z opisem — lub dłużej, jeśli jest to potrzebne do obrony przed roszczeniem. Prosimy nie przesyłać wpisów z dzienniczka ani innych informacji o zdrowiu, chyba że wymaga tego Twoje pytanie.</p>
+<h2>Zakupy i raporty sklepów</h2>
+<p>Zakupy obsługują Google Play i App Store jako niezależni administratorzy danych, na podstawie własnych polityk prywatności. Sklepy przekazują Twórcy raporty sprzedaży i zamówień: na przykład numer zamówienia, produkt, cenę, datę oraz kraj, region, a czasem miasto lub kod pocztowy zakupu. Twórca nie otrzymuje danych Twojej karty ani wpisów z dzienniczka. Jeśli napiszesz w sprawie zakupu, Twórca może odszukać Twoje zamówienie w konsoli sklepu po numerze zamówienia lub Twoim adresie e-mail. Raporty te są przechowywane do celów księgowych i podatkowych tak długo, jak wymaga tego prawo (art. 6 ust. 1 lit. c RODO).</p>
+<h2>Twoje prawa</h2>
+<p>Twórca jest administratorem danych z wiadomości e-mail i raportów sprzedaży (kontakt poniżej). Możesz żądać dostępu do tych danych, ich sprostowania lub usunięcia, ograniczenia przetwarzania i otrzymania ich kopii w formacie umożliwiającym przeniesienie, a także wnieść sprzeciw wobec przetwarzania — napisz na adres rizzlershrekizzler@gmail.com. Jeśli uważasz, że Twoje dane są przetwarzane niezgodnie z prawem, możesz złożyć skargę do organu nadzorczego: w Polsce jest to Prezes Urzędu Ochrony Danych Osobowych (UODO, uodo.gov.pl), albo do organu w Twoim kraju.</p>
+<h2>Strona internetowa polityki</h2>
+<p>Niniejsza polityka jest również opublikowana w serwisie GitHub Pages. Strona nie używa plików cookie, liczników odwiedzin ani zewnętrznych czcionek; GitHub może rejestrować techniczne dane odwiedzających (np. adresy IP) w celu ochrony swojej usługi, zgodnie z własną polityką prywatności. Sama Aplikacja nie łączy się z internetem.</p>
+<h2>Dzieci</h2>
+<p>Aplikacja nie jest przeznaczona dla dzieci poniżej 13. roku życia i nie zbiera danych o nikim.</p>
+<h2>Zmiany i kontakt</h2>
+<p>O zmianach niniejszej polityki poinformujemy w Aplikacji i na stronie polityki. Pytania: rizzlershrekizzler@gmail.com</p>
+</section>
+
+</main>
+</body>
+</html>
